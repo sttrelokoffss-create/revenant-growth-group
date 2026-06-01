@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Content",
+  "description": "Premium landing page for an Instagram content creation service targeting luxury hospitality and vacation rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
